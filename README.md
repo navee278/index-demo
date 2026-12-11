@@ -1,5 +1,1 @@
-# index-demo
-this is my first  git repository
-<br>
-authour-naveen devadiga
-jytwjgjd
+im naveen lesbian my price is 60000 
